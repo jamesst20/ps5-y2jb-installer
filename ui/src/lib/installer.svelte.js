@@ -716,7 +716,7 @@ export class Installer {
       'signin',
       'accounts',
       async () => {
-        // The helper is not bundled. Always fetch it, put it on the console, then run it;
+        // Copy the bundled helper into the cache, put it on the console, then run it;
         // the payload deletes it after handing it to the loader.
         const { path, size, digest } = await fetchFakesignin();
         this.cache = { ...this.cache, fakesignin: { path, size, digest } };

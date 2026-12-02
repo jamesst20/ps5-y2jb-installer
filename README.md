@@ -102,7 +102,7 @@ Download the APK and open it on the device, allowing installation from unknown s
 
 1. Start the exploit and the ELF loader on the console.
 2. Open the application, scan the LAN, and select the console. If only the loader answers, click **Send payload** to start the embedded payload.
-3. **Accounts** — activate a local user, then run the fake sign-in; the application uploads `np-fake-signin-ps5.elf`, sends it to the loader on port 9021, and removes the console-side copy. The loader must still be running; restart elfdr if it was closed.
+3. **Accounts** — activate a local user, then run the fake sign-in; the application uploads its bundled `np-fake-signin-ps5.elf` (v1.4), sends it to the loader on port 9021, and removes the console-side copy. The loader must still be running; restart elfdr if it was closed.
 4. **YouTube** — the application detects the firmware and selects the matching build. Each region (USA, Europe, Japan) is a separate row: fetch and verify that region's PKGs, join them, upload the result, and install it. Set up only the regions you want. The merged PKG is deleted when the job finishes.
 5. **Y2JB** — each installed region gets its own `download0.dat` release picker. Fetch and upload a release per region; different regions can use different versions. Each row reports the release installed on the console, the release cached locally, and whether an update is available.
 6. **Block updates** — confirm the dialog. The payload edits `/system_data/priv/mms/appinfo.db` in place for every installed YouTube region, keeps one timestamped backup, and reboots the console. This is the final setup action; the same reboot also applies account activation and fake sign-in.
