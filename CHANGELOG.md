@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.4.1 — 2026-12-02
+
 ### Changed
 
 - The fake-sign-in payload (`np-fake-signin-ps5.elf` v1.4) now ships with the application instead of being downloaded from etawen.dev, whose release links sit behind a Cloudflare challenge that made the download fail for many users.
